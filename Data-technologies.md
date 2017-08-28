@@ -41,10 +41,57 @@ A tree to check the user has entered a correct name or not
 2> Apriori 
 3> FP growth Alogo
 4> Association rule Minning :  
+If then statement in an database  to group together yp get information  
+Ex : 
+
+APPRIORI ALGO
+Ancident :+1: 
+Support : 
+Confidence: A also B
+
+Types : 
+1_ 1 dimesnsional rule :
+2 Multi dimension association:  
+A age of 1- with sex male will purcghase milk.
+3: hybrid Dimension: 
+6 is getting Tea he can get buscuit also
+
+Apriori Algorithm 
 5> Knap snack Algo
 
 
+Clustering techinique:
+Combining data based upon field 
+raw data --- algo --- cluster data 
 
+Clustering Algo :+1: 
+Raw data (Binary,string,Nummber) 
+
+Types:
+1)partitioning method :+1: 
+Based on data partition
+2)Hierchical mthd:
+Finding new cluster using old cluster
+> Aglomeritive method:
+Bottom up , starts at point and recursive when a group of is found 
+> Divisive methd
+Divide teh cluster in small cluster 
+
+3)Density mthd:
+High density point is contreted 
+4)Model Mthd:
+Mode for each cluster and then they are mapped 
+5)Constraint Based mthd:
+
+Constarint given by the user
+
+algorithms:
+> Kmeans 
+> Fuzzy c means 
+> Hierchial clustreing 
+> Mix of Gaussian 
+
+ 
 
 
 
